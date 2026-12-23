@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+.env.local
+.lqbs-store
+server.js
+*.log
+.DS_Store

@@ -1,0 +1,6 @@
+{
+  "name": "LQBS Dormitory Management System",
+  "description": "Sistem Manajemen Asrama dan Autentikasi Internal Lampung Quranic Boarding School berbasis RBAC, session aman, dan integrasi PostgreSQL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
